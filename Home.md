@@ -7,11 +7,23 @@
 
 ## 01 DC/OS bootstarap server
 
+```bash
+```
+
 ## 02 DC/OS master agents
+
+```bash
+```
 
 ## 03 kafka cluster
 
+```bash
+```
+
 ## 04 metric aggregation
+
+```bash
+```
 
 ### 04-1 influxdb
 
