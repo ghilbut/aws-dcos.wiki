@@ -1,3 +1,16 @@
+# VPC
+
+----
+----
+
+# DC/OS Environment
+
+## 01 DC/OS bootstarap server
+
+## 02 DC/OS master agents
+
+## 03 kafka cluster
+
 ## 04 metric aggregation
 
 ### 04-1 influxdb
