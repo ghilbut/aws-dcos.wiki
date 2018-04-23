@@ -61,8 +61,6 @@ $ ansible-playbook -i inventories/{{zone}}/ dcos-grafana.yml
 ---
 
 ## 05 log aggregation
-***
-
 
 ### 05-1 elasticsearch master + data + ingest nodes
 
