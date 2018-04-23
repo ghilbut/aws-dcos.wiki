@@ -44,6 +44,8 @@ $ docker run --rm -it influxdb:1.5.2 influx -host <hostname>
 > GRANT READ ON "telegraf_system_v1_reader" TO "telegraf_system_v1_reader"
 ```
 
+참고: [Authentication and authorization in InfluxDB](https://docs.influxdata.com/influxdb/v1.5/query_language/authentication_and_authorization/)
+
 ### 04-2 telegraf kafka consumers
 
 ```bash
