@@ -1,7 +1,7 @@
 # VPC
 
-----
-----
+---
+---
 
 # DC/OS Environment
 
@@ -58,9 +58,11 @@ $ ansible-playbook -i inventories/{{zone}}/ dcos-telegraf-consumer.yml
 $ ansible-playbook -i inventories/{{zone}}/ dcos-grafana.yml
 ```
 
-----
+---
 
 ## 05 log aggregation
+***
+
 
 ### 05-1 elasticsearch master + data + ingest nodes
 
@@ -95,7 +97,7 @@ $ ansible-playbook -i inventories/{{zone}}/ es6-coord-kibana.yml
 $ ansible-playbook -i inventories/{{zone}}/ es6-coord-logstash.yml
 ```
 
-----
+---
 
 ## 06 marathon-lb external
 
@@ -107,7 +109,7 @@ $ ansible-playbook -i inventories/{{zone}}/ ec2-dcos-mlb-external.yml
 $ ansible-playbook -i inventories/{{zone}}/ dcos-mlb-external.yml
 ```
 
-----
+---
 
 ## 07 haproxy
 
