@@ -67,7 +67,7 @@ $ sudo mkdir -p /home/centos/dcos/bootstrap/genconf
 $ mv /tmp/platform.pem /home/centos/dcos/bootstrap/genconf/ssh_key
 
 # make ip-detect for aws
-$ tee /home/centos/dcos/bootstrap/genconf/ip-detect << "EOF"
+$ tee /home/centos/dcos/bootstrap/genconf/ip-detect <<-EOF
 #!/bin/sh
 # Example ip-detect script using an external authority
 # Uses the AWS Metadata Service to get the node's internal
