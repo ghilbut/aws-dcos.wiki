@@ -76,7 +76,7 @@ curl -fsSL http://169.254.169.254/latest/meta-data/local-ipv4
 EOF
 
 # create config.yaml
-$ tee /home/centos/dcos/bootstrap/genconf/config.yaml << 'EOF'
+$ tee /home/centos/dcos/bootstrap/genconf/config.yaml <<-EOF
 bootstrap_url: http://10.0.0.249
 cluster_name: {{ DC/OS cluster name }}
 exhibitor_storage_backend: static
