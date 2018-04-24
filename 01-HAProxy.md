@@ -17,30 +17,31 @@ $ ansible-playbook -i inventories/{{zone}}/ haproxy.yml
 > 1. AMI 선택 (Choose AMI)
 >     * AWS Marketplace
 >     * CentOS 7 (x86_64) - with Updates HVM
->       * ami-995cf3f7
 > 2. 인스턴스 유형 선택 (Choose Instance Type)
->     * t2.small
+>     * m5.large
 > 3. 인스턴스 구성 (Configure Instance)
 >     * Number of instances: 1
->     * Network: vpc-platform
->     * Subnet: subnet-platform-mgmt-0a
->     * T2 Unlimited: Enable
+>     * Network: {{ vpc }}
+>     * Subnet: {{ public subnet }}
+>     * Auto-assign Public IP: Enable
 >     * Network interfaces
 >       * Primary IP: 10.0.0.249
 > 4. 스토리지 추가 (Add Storage)
->     * Size: 16 (GiB)
+>     * Size: 8 (GiB)
 >     * Delete on Termination: yes
 > 5. 태그 추가 (Add Tags)
->     * Name: ec2-dcos-bootstrap-a
->     * organization: platform
->     * owner: ghilbut
+>     * Name: ec2-haproxy-{{ zone }}
+>     * organization: {{ organization }}
+>     * owner: {{ owner }}
 > 6. 보안그룹 구성 (Configure Security Group)
 >     * Select an existing security group
->     * platform-private
+>       * {{ public security group }}
 > 7. 검토 (Review)
->     * press Launch
+>     * press **Launch**
 >
 > Select a key pair
 >   * Choose an existing key pair
->     * platform
+>     * {{ key name }}
 >   * press Launch Instance
+
+## B-2.
