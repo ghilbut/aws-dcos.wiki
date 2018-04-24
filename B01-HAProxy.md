@@ -74,7 +74,7 @@ local0.=info     /var/log/haproxy/access.log
 local1.notice    /var/log/haproxy/status.log
 EOF
 
-$ sudo tee /etc/logrotate.d/ << 'EOF'
+$ sudo tee /etc/logrotate.d/ <<-EOF
 /var/log/haproxy/access.log
 /var/log/haproxy/status.log {
   daily
