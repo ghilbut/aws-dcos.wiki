@@ -1,6 +1,6 @@
 # A. Ansible
 
-## A-1. Elasticsearch Master Data Nodes
+## A-1. Elasticsearch Master+Data+Ingest Nodes
 
 ```bash
 # create aws ec2 instances
