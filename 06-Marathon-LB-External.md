@@ -1,4 +1,4 @@
-A. Ansible
+# A. Ansible
 
 ```bash
 # create aws ec2 instances
@@ -10,4 +10,4 @@ $ ansible-playbook -i inventories/{{zone}}/ dcos-mlb-external.yml
 
 ---
 
-B. Manual
+# B. Manual
