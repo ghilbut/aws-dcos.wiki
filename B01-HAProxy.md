@@ -4,7 +4,7 @@
 # create aws ec2 instances
 $ ansible-playbook -i inventories/{{zone}}/ ec2-haproxy.yml
 
-# install marathon-lb grouped external on DC/OS agent
+# install haproxy for DC/OS environments
 $ ansible-playbook -i inventories/{{zone}}/ install-haproxy.yml
 ```
 
