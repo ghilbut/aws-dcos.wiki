@@ -22,9 +22,6 @@
 
 ## 04 metric aggregation
 
-```bash
-```
-
 ### 04-1 influxdb
 
 ```bash
