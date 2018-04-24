@@ -25,7 +25,7 @@ $ ansible-playbook -i inventories/{{zone}}/ haproxy.yml
 >     * Subnet: {{ public subnet }}
 >     * Auto-assign Public IP: Enable
 >     * Network interfaces
->       * Primary IP: 10.0.0.249
+>       * Primary IP: {{ private ip address }}
 > 4. 스토리지 추가 (Add Storage)
 >     * Size: 8 (GiB)
 >     * Delete on Termination: yes
