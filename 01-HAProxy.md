@@ -46,15 +46,15 @@ $ ansible-playbook -i inventories/{{zone}}/ haproxy.yml
 
 ## B-2. Install HAProxy
 
-### B-2a. [[install docker | 00-Common#1-install-docker]]
+### [[install docker | 00-Common#1-install-docker]]
 
-### B-2b. install telegraf
+### install telegraf
 
-### B-2c. haproxy log aggregation
+### haproxy log aggregation
 
-### B-2d. set haproxy configuration
+### set haproxy configuration
 
-### B-2e. run haproxy
+### run haproxy
 
 ```bash
 $ docker run -d \
@@ -66,7 +66,7 @@ $ docker run -d \
              haproxy:1.8.8
 ```
 
-### B-2f. set rsyslog and logrotate
+### set rsyslog and logrotate
 
 ```bash
 $ sudo tee /etc/rsyslog.d/haproxy << 'EOF'
