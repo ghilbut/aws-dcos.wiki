@@ -69,7 +69,7 @@ $ docker run -d \
 ### set rsyslog and logrotate
 
 ```bash
-$ sudo tee /etc/rsyslog.d/haproxy << 'EOF'
+$ sudo tee /etc/rsyslog.d/haproxy <<-EOF
 local0.=info     /var/log/haproxy/access.log
 local1.notice    /var/log/haproxy/status.log
 EOF
