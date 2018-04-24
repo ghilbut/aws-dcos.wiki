@@ -36,3 +36,9 @@ $ ansible-playbook -i inventories/{{zone}}/ dcos-grafana.yml
 ---
 
 # B. Manual
+
+## B-1. InfluxDB
+
+## B-2. Telegraf Kafka Consumer
+
+## B-3. Grafana
