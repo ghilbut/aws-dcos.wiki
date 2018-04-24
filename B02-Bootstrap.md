@@ -5,7 +5,7 @@
 $ ansible-playbook -i inventories/{{zone}}/ ec2-dcos-bootstrap.yml
 
 # install DC/OS bootstrap
-$ ansible-playbook -i inventories/{{zone}}/ dcos-bootstrap.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-bootstrap.yml
 ```
 
 ---
