@@ -36,3 +36,8 @@ $ ansible-playbook -i inventories/{{zone}}/ es6-coord-logstash.yml
 ---
 
 # B. Manual
+
+## A-1. Elasticsearch Master Data Nodes
+## A-2. Elasticsearch Coordinationg Nodes
+## A-3. Kibana
+## A-4. Logstash
