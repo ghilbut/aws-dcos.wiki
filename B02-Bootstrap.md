@@ -102,7 +102,7 @@ $ curl -OL https://downloads.dcos.io/dcos/stable/1.11.1/dcos_generate_config.sh
 $ sudo bash dcos_generate_config.sh --genconf
 
 # make file for health check
-$ tee /home/centos/dcos/bootstrap/genconf/serve/health << 'EOF'
+$ tee /home/centos/dcos/bootstrap/genconf/serve/health <<-EOF
 OK
 EOF
 
