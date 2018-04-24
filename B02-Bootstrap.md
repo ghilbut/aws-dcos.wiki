@@ -61,6 +61,16 @@ $ scp -i files/platform.pem files/platform.pem centos@10.0.0.249:/tmp/platform.p
 
 ```bash
 $ sudo mkdir -p /home/centos/dcos/bootstrap/genconf
+
+$ mv /tmp/platform.pem /home/centos/dcos/bootstrap/genconf/ssh_key
+
+$ tee /home/centos/dcos/bootstrap/genconf/ip-detect << 'EOF'
+#!/bin/sh
+# Example ip-detect script using an external authority
+# Uses the AWS Metadata Service to get the node's internal
+# ipv4 address
+curl -fsSL http://169.254.169.254/latest/meta-data/local-ipv4
+EOF
  
 $ tee /home/centos/dcos/bootstrap/genconf/config.yaml << 'EOF'
 bootstrap_url: http://10.0.0.249
@@ -80,23 +90,12 @@ resolvers:
 - 8.8.8.8
 - 10.0.0.2
 ssh_user: centos
-EOF
- 
-$ tee /whalex/dcos/bootstrap/genconf/ip-detect << 'EOF'
-#!/bin/sh
-# Example ip-detect script using an external authority
-# Uses the AWS Metadata Service to get the node's internal
-# ipv4 address
-curl -fsSL http://169.254.169.254/latest/meta-data/local-ipv4
-EOF
- 
-$ mv /tmp/platform.pem /home/centos/dcos/bootstrap/genconf/ssh_key
- 
+EOF 
+
 $ cd /home/centos/dcos/bootstrap
 $ curl -OL https://downloads.dcos.io/dcos/stable/1.11.1/dcos_generate_config.sh
 $ sudo bash dcos_generate_config.sh --genconf
- 
- 
+
 $ tee /home/centos/dcos/bootstrap/genconf/serve/health << 'EOF'
 OK
 EOF
