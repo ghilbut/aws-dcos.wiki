@@ -60,10 +60,13 @@ $ scp -i files/platform.pem files/platform.pem centos@10.0.0.249:/tmp/platform.p
 ### make bootstrap environments
 
 ```bash
+# create working directory
 $ sudo mkdir -p /home/centos/dcos/bootstrap/genconf
 
+# copy ssh key
 $ mv /tmp/platform.pem /home/centos/dcos/bootstrap/genconf/ssh_key
 
+# make ip-detect for aws
 $ tee /home/centos/dcos/bootstrap/genconf/ip-detect << 'EOF'
 #!/bin/sh
 # Example ip-detect script using an external authority
@@ -71,7 +74,8 @@ $ tee /home/centos/dcos/bootstrap/genconf/ip-detect << 'EOF'
 # ipv4 address
 curl -fsSL http://169.254.169.254/latest/meta-data/local-ipv4
 EOF
- 
+
+# create config.yaml
 $ tee /home/centos/dcos/bootstrap/genconf/config.yaml << 'EOF'
 bootstrap_url: http://10.0.0.249
 cluster_name: {{ DC/OS cluster name }}
@@ -92,13 +96,17 @@ resolvers:
 ssh_user: centos
 EOF 
 
+# download generation script
 $ cd /home/centos/dcos/bootstrap
 $ curl -OL https://downloads.dcos.io/dcos/stable/1.11.1/dcos_generate_config.sh
 $ sudo bash dcos_generate_config.sh --genconf
 
+# make file for health check
 $ tee /home/centos/dcos/bootstrap/genconf/serve/health << 'EOF'
 OK
 EOF
+
+# run nginx server
 $ docker run -d -p 80:80 --name dcos.nginx -v /home/centos/dcos/bootstrap/genconf/serve:/usr/share/nginx/html:ro nginx
 $ curl http://bootstrap.dcos.in/health
 OK
