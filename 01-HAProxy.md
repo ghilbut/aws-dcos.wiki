@@ -46,7 +46,7 @@ $ ansible-playbook -i inventories/{{zone}}/ haproxy.yml
 
 ## B-2. Install HAProxy
 
-### B-2a. install docker
+### B-2a. [[install docker | 00-Common#1-install-docker]]
 
 ### B-2b. install telegraf
 
