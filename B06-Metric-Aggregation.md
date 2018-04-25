@@ -1,3 +1,10 @@
+* [[ 1. InfluxDB | B06-Metric-Aggregation#1-influxdb]]
+  * [[ 1-A. Ansible | B06-Metric-Aggregation#1-a-ansible]]
+  * [[ 1-B. Manual | B06-Metric-Aggregation#1-b-manual]]
+  * [[ 1-C. Create Database and User | B06-Metric-Aggregation#1-c-create-database-and-user]]
+
+---
+
 # 1. InfluxDB
 
 ## 1-A. Ansible
