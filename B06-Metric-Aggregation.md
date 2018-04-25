@@ -2,6 +2,12 @@
   * [[ 1-A. Ansible | B06-Metric-Aggregation#1-a-ansible]]
   * [[ 1-B. Manual | B06-Metric-Aggregation#1-b-manual]]
   * [[ 1-C. Create Database and User | B06-Metric-Aggregation#1-c-create-database-and-user]]
+* [[ 2. Telegraf Kafka Consumer | B06-Metric-Aggregation#2-telegraf-kafka-consumer]]
+  * [[ 2-A. Ansible | B06-Metric-Aggregation#2-a-ansible]]
+  * [[ 2-B. Manual | B06-Metric-Aggregation#2-b-manual]]
+* [[ 3. Grafana | B06-Metric-Aggregation#3-grafana]]
+  * [[ 3-A. Ansible | B06-Metric-Aggregation#3-a-ansible]]
+  * [[ 3-B. Manual | B06-Metric-Aggregation#3-b-manual]]
 
 ---
 
