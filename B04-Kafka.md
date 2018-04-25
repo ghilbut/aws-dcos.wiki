@@ -1,5 +1,13 @@
 # A. Ansible
 
+```bash
+# create aws ec2 instances
+$ ansible-playbook -i inventories/{{zone}}/ ec2-kafka.yml
+
+# install DC/OS master
+$ ansible-playbook -i inventories/{{zone}}/ install-kafka.yml
+```
+
 ---
 
 # B. Manual
