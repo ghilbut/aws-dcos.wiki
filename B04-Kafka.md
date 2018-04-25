@@ -14,7 +14,7 @@ $ ansible-playbook -i inventories/{{zone}}/ install-kafka.yml
 
 ---
 
-# C. Create Topic
+# C. Create Topics
 
 ```bash
 # create topic named telefraf-system-v1
