@@ -22,5 +22,4 @@ $ kafka-topics.sh --create --partitions 2 --replication-factor 3 --topic telefra
 
 # create topic named filebeat-dcos-v1
 $ kafka-topics.sh --create --partitions 2 --replication-factor 3 --topic filebeat-dcos-v1 --zookeeper 10.0.0.250:2181/kafka/default
-# 
 ```
