@@ -2,10 +2,10 @@
   * [[ 1-A. Ansible | B06-Metric-Aggregation#1-a-ansible]]
   * [[ 1-B. Manual | B06-Metric-Aggregation#1-b-manual]]
   * [[ 1-C. Create Database and User | B06-Metric-Aggregation#1-c-create-database-and-user]]
-* [[ 2. Telegraf Kafka Consumer | B06-Metric-Aggregation#2-telegraf-kafka-consumer]]
+* [[ 2. Grafana | B06-Metric-Aggregation#2-grafana]]
   * [[ 2-A. Ansible | B06-Metric-Aggregation#2-a-ansible]]
   * [[ 2-B. Manual | B06-Metric-Aggregation#2-b-manual]]
-* [[ 3. Grafana | B06-Metric-Aggregation#3-grafana]]
+* [[ 3. Telegraf Kafka Consumer | B06-Metric-Aggregation#3-telegraf-kafka-consumer]]
   * [[ 3-A. Ansible | B06-Metric-Aggregation#3-a-ansible]]
   * [[ 3-B. Manual | B06-Metric-Aggregation#3-b-manual]]
 
@@ -54,12 +54,12 @@ $ docker run --rm -it influxdb:1.5.2 influx -host <hostname>
 
 ---
 
-# 2. Telegraf Kafka Consumer
+# 2. Grafana
 
 ## 2-A. Ansible
 
 ```bash
-$ ansible-playbook -i inventories/{{zone}}/ install-dcos-telegraf-consumer.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-grafana.yml
 ```
 
 ## 2-B. Manual
@@ -70,12 +70,12 @@ $
 
 ---
 
-# 3. Grafana
+# 3. Telegraf Kafka Consumer
 
 ## 3-A. Ansible
 
 ```bash
-$ ansible-playbook -i inventories/{{zone}}/ install-dcos-grafana.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-telegraf-consumer.yml
 ```
 
 ## 3-B. Manual
