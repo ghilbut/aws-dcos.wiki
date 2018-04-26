@@ -20,7 +20,7 @@
 $ ansible-playbook -i inventories/{{zone}}/ ec2-dcos-influxdb.yml
 
 # install influxdb on DC/OS agent
-$ ansible-playbook -i inventories/{{zone}}/ dcos-influxdb.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-influxdb.yml
 ```
 
 ## 1-B. Manual
@@ -51,7 +51,7 @@ $ docker run --rm -it influxdb:1.5.2 influx -host <hostname>
 ## 2-A. Ansible
 
 ```bash
-$ ansible-playbook -i inventories/{{zone}}/ dcos-telegraf-consumer.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-telegraf-consumer.yml
 ```
 
 ## 2-B. Manual
@@ -67,7 +67,7 @@ $
 ## 3-A. Ansible
 
 ```bash
-$ ansible-playbook -i inventories/{{zone}}/ dcos-grafana.yml
+$ ansible-playbook -i inventories/{{zone}}/ install-dcos-grafana.yml
 ```
 
 ## 3-B. Manual
