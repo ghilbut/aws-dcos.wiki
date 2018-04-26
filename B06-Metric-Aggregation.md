@@ -37,9 +37,9 @@ $ docker run --rm -it influxdb:1.5.2 influx -host <hostname>
 > CREATE DATABASE telegraf_system_v1
 > USE telegraf_system_v1
 > CREATE USER telegraf_system_v1 WITH PASSWORD '<password>'
-> GRANT [READ,WRITE] ON "telegraf_system_v1" TO "telegraf_system_v1"
+> GRANT ALL ON "telegraf_system_v1" TO "telegraf_system_v1"
 > CREATE USER telegraf_system_v1_reader WITH PASSWORD '<password>'
-> GRANT READ ON "telegraf_system_v1_reader" TO "telegraf_system_v1_reader"
+> GRANT READ ON "telegraf_system_v1_reader" TO "telegraf_system_v1"
 ```
 
 참고: [Authentication and authorization in InfluxDB](https://docs.influxdata.com/influxdb/v1.5/query_language/authentication_and_authorization/)
