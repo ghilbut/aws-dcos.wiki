@@ -1,7 +1,6 @@
 # VPC
 
 ---
----
 
 # DC/OS Environment
 
