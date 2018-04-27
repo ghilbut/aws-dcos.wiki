@@ -2,10 +2,10 @@
 
 ```bash
 # create aws ec2 instances
-$ ansible-playbook -i inventories/{{zone}}/ ec2-haproxy.yml
+$ ansible-playbook -i inventories/{{name}}/ -e zone={{zone}} ec2-haproxy.yml
 
 # install haproxy for DC/OS environments
-$ ansible-playbook -i inventories/{{zone}}/ install-haproxy.yml
+$ ansible-playbook -i inventories/{{zone}}/ -e zone={{zone}} install-haproxy.yml
 ```
 
 ---
@@ -30,7 +30,7 @@ $ ansible-playbook -i inventories/{{zone}}/ install-haproxy.yml
 >     * Size: 8 (GiB)
 >     * Delete on Termination: yes
 > 5. 태그 추가 (Add Tags)
->     * Name: ec2-haproxy-{{ zone }}
+>     * Name: ec2-{{ zone }}-haproxy
 >     * organization: {{ organization }}
 >     * owner: {{ owner }}
 > 6. 보안그룹 구성 (Configure Security Group)
