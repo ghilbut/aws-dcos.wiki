@@ -88,7 +88,7 @@ $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclien
 * **Download OpenVPN client configuation**
 
 ```bash
-scp -i files/{{ssh_key}} ubuntu@{{openvpn_public_ip}}:/home/ubuntu/{{name}}.ovpn ~/Downloads/{{name}}.ovpn
+scp -i files/{ssh_key} ubuntu@{openvpn_public_ip}:/home/ubuntu/{name}.ovpn ~/Downloads/{name}.ovpn
 ```
 
 * **Download and run client application for MacOS X**
@@ -147,5 +147,5 @@ default            192.168.21.1       UGSc           39        3     en0
 * **check validation**
 
 ```bash
-$ ssh -i files/{{ssh_key}} ubuntu@{{openvpn_private_ip}}
+$ ssh -i files/{ssh_key} ubuntu@{openvpn_private_ip}
 ```
