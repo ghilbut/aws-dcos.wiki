@@ -111,11 +111,15 @@ $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclien
 
 * **Download OpenVPN client configuation**
 
+> OpenVPN 서버에서 클라이언트 설정 파일을 다운로드 받는다.
+
 ```bash
 scp -i files/{ssh_key} ubuntu@{openvpn_public_ip}:/home/ubuntu/{name}.ovpn ~/Downloads/{name}.ovpn
 ```
 
 * **Download and run client application for MacOS X**
+
+> 아래의 프로그램을 설치하고 다운로드 받은 클라이언트 설정 파일을 프로그램에 적용한다.
 
 Tunnelblick ([Download](https://tunnelblick.net/))
 
