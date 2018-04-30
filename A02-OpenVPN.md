@@ -1,4 +1,4 @@
-# 1. Installation
+# 1. Create EC2 Instance and Install Docker
 
 ## 1-A. Ansible
 
