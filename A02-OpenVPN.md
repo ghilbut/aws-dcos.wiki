@@ -4,6 +4,8 @@
 
 ### 1-A1. Create OpenVPN
 
+OpenVPN EC2 인스턴스를 생성하고 Docker를 설치합니다.
+
 ```bash
 # create ec2 instance
 $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-create.yml
@@ -13,6 +15,8 @@ $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-docker.yml
 ```
 
 ### 1-A2. Remove OpenVPN
+
+OpenVPN을 제거합니다.
 
 ```bash
 $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
