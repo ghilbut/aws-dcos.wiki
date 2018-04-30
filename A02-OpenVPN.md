@@ -69,9 +69,19 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 
 * **Modify server configuration for client**
 
+**block-outside-dns** 옵션을 비활성화 하고, 라우팅 경로를 VPC 범위로 제한한다.  
+**10.0.0.0/16**(_10.0.0.0 255.255.0.0_)은 **샘플 VPC**의 **CIDR** 값이다.
+아래의 **route** 값은 자신의 **VPC CIDR** 값에 맞추어 설정하도록 한다.
+
 ```bash
 $ sudo vi /home/ubuntu/openvpn/openvpn.conf
+
 ...
+# disable below option for MacOS X and Tunnelblick
+#push "block-outside-dns"
+
+...
+# append below option
 push "route 10.0.0.0 255.255.0.0"
 ```
 
