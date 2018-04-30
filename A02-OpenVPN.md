@@ -4,7 +4,7 @@
 
 ### 1-A1. Create OpenVPN
 
-OpenVPN EC2 인스턴스를 생성하고 Docker를 설치합니다.
+> OpenVPN EC2 인스턴스를 생성하고 Docker를 설치한다.
 
 ```bash
 # create ec2 instance
@@ -16,7 +16,7 @@ $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-docker.yml
 
 ### 1-A2. Remove OpenVPN
 
-OpenVPN을 제거합니다.
+> OpenVPN을 제거한다.
 
 ```bash
 $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
@@ -69,9 +69,9 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 
 * **Modify server configuration for client**
 
-**block-outside-dns** 옵션을 비활성화 하고, 라우팅 경로를 VPC 범위로 제한한다.  
-**10.0.0.0/16**(_10.0.0.0 255.255.0.0_)은 **샘플 VPC**의 **CIDR** 값이다.
-아래의 **route** 값은 자신의 **VPC CIDR** 값에 맞추어 설정하도록 한다.
+> **block-outside-dns** 옵션을 비활성화 하고, 라우팅 경로를 VPC 범위로 제한한다.  
+> **10.0.0.0/16**(_10.0.0.0 255.255.0.0_)은 **샘플 VPC**의 **CIDR** 값이다.  
+> 아래의 **route** 값은 자신의 **VPC CIDR** 값에 맞추어 설정하도록 한다.
 
 ```bash
 $ sudo vi /home/ubuntu/openvpn/openvpn.conf
