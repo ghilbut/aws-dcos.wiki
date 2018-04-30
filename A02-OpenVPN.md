@@ -174,6 +174,8 @@ default            192.168.21.1       UGSc           39        3     en0
 
 * **check validation**
 
+> OpenVPN 환경 설정이 성공하면 Private IP를 이용하여 서버에 SSH로 연결이 가능해진다.
+
 ```bash
 $ ssh -i files/{ssh_key} ubuntu@{openvpn_private_ip}
 ```
