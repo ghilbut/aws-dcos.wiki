@@ -43,7 +43,7 @@ $ ssh -i files/{ssh_key} ubuntu@{openvpn_public_ip}
 * **Set system environments**
 
 ```bash
-$ sudo vi /etc/environment**
+$ sudo vi /etc/environment
 ...
 OVPN_DATA="/home/ubuntu/openvpn/"
 
