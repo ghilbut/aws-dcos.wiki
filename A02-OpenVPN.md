@@ -41,7 +41,7 @@ $
 * **Connect to openvpn server via ssh**
 
 ```bash
-$ ssh -i files/{ssh_key} ubuntu@{openvpn_public_ip}
+$ ssh -i inventories/{role}/files/{ssh_key} ubuntu@{openvpn_public_ip}
 ```
 
 * **Set system environments**
@@ -114,7 +114,7 @@ $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclien
 > OpenVPN 서버에서 클라이언트 설정 파일을 다운로드 받는다.
 
 ```bash
-scp -i files/{ssh_key} ubuntu@{openvpn_public_ip}:/home/ubuntu/{name}.ovpn ~/Downloads/{name}.ovpn
+scp -i inventories/{role}/files/{ssh_key} ubuntu@{openvpn_public_ip}:/home/ubuntu/{name}.ovpn ~/Downloads/{name}.ovpn
 ```
 
 * **Download and run client application for MacOS X**
@@ -177,5 +177,5 @@ default            192.168.21.1       UGSc           39        3     en0
 > OpenVPN 환경 설정이 성공하면 Private IP를 이용하여 서버에 SSH로 연결이 가능해진다.
 
 ```bash
-$ ssh -i files/{ssh_key} ubuntu@{openvpn_private_ip}
+$ ssh -i inventories/{role}/files/{ssh_key} ubuntu@{openvpn_private_ip}
 ```
