@@ -19,7 +19,7 @@ $ ansible-playbook -i inventories/{role}/ -e zone={zone} openvpn-docker.yml
 > OpenVPN을 제거한다.
 
 ```bash
-$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
+$ ansible-playbook -i inventories/{role}/ -e zone={zone} openvpn-remove.yml
 ```
 
 ---
