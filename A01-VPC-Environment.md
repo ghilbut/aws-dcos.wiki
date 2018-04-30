@@ -14,7 +14,8 @@ $ ansible-playbook -i inventories/{role}/ vpc-create.yml
 ## A-3. Remove VPC Environment
 
 > 지금까지 구성된 VPC 환경을 제거하고 싶다면, 아래의 명령으로 가능하다.  
-> 다만, VPC 환경 생성 이후 만들어진 EC2 인스턴스를 비롯하여 네트워크 환경에 종속적인 모든 구성들이 먼저 해제되어 있어야 한다.
+> 다만, VPC 환경 생성 이후 만들어진 EC2 인스턴스를 비롯하여  
+> 네트워크 환경에 종속적인 모든 구성들이 먼저 해제되어 있어야 한다.
 
 ```bash
 $ ansible-playbook -i inventories/{role}/ vpc-remove.yml
