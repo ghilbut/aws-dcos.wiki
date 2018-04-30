@@ -69,6 +69,12 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 
 * **Modify server configuration for client**
 
+```bash
+$ sudo vi /home/ubuntu/openvpn/openvpn.conf
+...
+push "route 10.0.0.0 255.255.0.0"
+```
+
 * **Run openvpn with docker**
 
 ```bash
