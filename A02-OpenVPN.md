@@ -41,7 +41,7 @@ $ ssh -i files/{ssh_key} ubuntu@{openvpn_public_ip}
 * **Set system environments**
 
 ```bash
-$ sudo vi /etc/environment
+$ sudo vi /etc/environment**
 ...
 OVPN_DATA="/home/ubuntu/openvpn/"
 
@@ -49,7 +49,7 @@ $ source /etc/environment
 $ echo $OVPN_DATA
 ```
 
-* **Set openvpn environment
+* **Set openvpn environment**
 
 ```bash
 $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_genconfig -u udp://{hostname}
@@ -65,13 +65,13 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 ```
 
-* **Run openvpn with docker
+* **Run openvpn with docker**
 
 ```bash
 $ docker run -v $OVPN_DATA:/etc/openvpn -d -p 1194:1194/udp --cap-add=NET_ADMIN --name openvpn kylemanna/openvpn:2.4
 ```
 
-* **Create client setting file
+* **Create client setting file**
 
 ```bash
 $ docker run -v $OVPN_DATA:/etc/openvpn --rm -it kylemanna/openvpn:2.4 easyrsa build-client-full {name} nopass
@@ -81,7 +81,7 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclient {name} > {name}.ovpn
 ```
 
-* Leave openvpn server
+* **Leave openvpn server**
 
 ```bash
 $ exit
