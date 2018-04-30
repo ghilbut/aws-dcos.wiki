@@ -1,4 +1,4 @@
-inventories/{{name}}/files/aws.ini
+inventories/{{role}}/files/aws.ini
 
 ```ini
 [credential]
