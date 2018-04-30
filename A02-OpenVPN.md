@@ -8,10 +8,10 @@
 
 ```bash
 # create ec2 instance
-$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-create.yml
+$ ansible-playbook -i inventories/{role}/ -e zone={zone} openvpn-create.yml
 
 # setup docker environment
-$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-docker.yml
+$ ansible-playbook -i inventories/{role}/ -e zone={zone} openvpn-docker.yml
 ```
 
 ### 1-A2. Remove OpenVPN
