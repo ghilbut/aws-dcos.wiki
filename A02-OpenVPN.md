@@ -4,16 +4,16 @@
 
 ```bash
 # create ec2 instance
-$ ansible-playbook -i inventories/platform/ -e zone={{zone}} openvpn-create.yml
+$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-create.yml
 
 # setup docker environment
-$ ansible-playbook -i inventories/platform/ -e zone={{zone}} openvpn-docker.yml
+$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-docker.yml
 ```
 
 ## A-2. Remove OpenVPN
 
 ```bash
-$ ansible-playbook -i inventories/platform/ -e zone={{zone}} openvpn-remove.yml
+$ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
 ```
 
 ---
@@ -29,6 +29,63 @@ $ ansible-playbook -i inventories/platform/ -e zone={{zone}} openvpn-remove.yml
 ## C-2. Modify Server Configuration for Client
 
 ## C-3. Install and Run Client
+
+참고: [Docker로 OpenVPN 쉽게 설치하기](https://rampart81.github.io/post/openvpn_aws/)
+
+* **Connect to openvpn server via ssh**
+
+```bash
+$ ssh -i files/{ssh_key} ubuntu@{openvpn_public_ip}
+```
+
+* **Set system environments**
+
+```bash
+$ sudo vi /etc/environment
+...
+OVPN_DATA="/home/ubuntu/openvpn/"
+
+$ source /etc/environment
+$ echo $OVPN_DATA
+```
+
+* **Set openvpn environment
+
+```bash
+$ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_genconfig -u udp://{hostname}
+$ docker run -v $OVPN_DATA:/etc/openvpn --rm -it kylemanna/openvpn:2.4 ovpn_initpki
+...
+Enter PEM pass phrase: ********
+Verifying - Enter PEM pass phrase: ********
+...
+Common Name (eg: your user, host, or server name) [Easy-RSA CA]: ↵
+...
+Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
+...
+Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
+```
+
+* **Run openvpn with docker
+
+```bash
+$ docker run -v $OVPN_DATA:/etc/openvpn -d -p 1194:1194/udp --cap-add=NET_ADMIN --name openvpn kylemanna/openvpn:2.4
+```
+
+* **Create client setting file
+
+```bash
+$ docker run -v $OVPN_DATA:/etc/openvpn --rm -it kylemanna/openvpn:2.4 easyrsa build-client-full {name} nopass
+...
+Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
+
+$ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclient {name} > {name}.ovpn
+```
+
+* Leave openvpn server
+
+```bash
+$ exit
+```
 
 ### C-3a. MaxOS X
 
@@ -94,5 +151,5 @@ default            192.168.21.1       UGSc           39        3     en0
 * **check validation**
 
 ```bash
-$ ssh -i files/{{ssh_key}} ubuntu@{openvpn_private_ip}
+$ ssh -i files/{{ssh_key}} ubuntu@{{openvpn_private_ip}}
 ```
