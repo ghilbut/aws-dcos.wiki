@@ -26,6 +26,10 @@ $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
 
 ## 1-B. Manual
 
+```bash
+$
+```
+
 ---
 
 # 2. Install and Setup OpenVPN with Docker
