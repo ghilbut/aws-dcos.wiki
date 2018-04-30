@@ -1,6 +1,8 @@
-# A. Ansible
+# 1. Installation
 
-## A-1. Create OpenVPN
+## 1-A. Ansible
+
+### 1-A1. Create OpenVPN
 
 ```bash
 # create ec2 instance
@@ -10,7 +12,7 @@ $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-create.yml
 $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-docker.yml
 ```
 
-## A-2. Remove OpenVPN
+### 1-A2. Remove OpenVPN
 
 ```bash
 $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
@@ -18,17 +20,13 @@ $ ansible-playbook -i inventories/platform/ -e zone={zone} openvpn-remove.yml
 
 ---
 
-# B. Manual
+## 1-B. Manual
 
 ---
 
-# C. Install and Setup OpenVPN with Docker
+# 2. Install and Setup OpenVPN with Docker
 
-## C-1. Install and Run OpenVPN
-
-## C-2. Modify Server Configuration for Client
-
-## C-3. Install and Run Client
+## 2-A. Install and Run OpenVPN
 
 참고: [Docker로 OpenVPN 쉽게 설치하기](https://rampart81.github.io/post/openvpn_aws/)
 
@@ -65,6 +63,8 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 ```
 
+* **Modify server configuration for client**
+
 * **Run openvpn with docker**
 
 ```bash
@@ -81,13 +81,9 @@ Enter pass phrase for /etc/openvpn/pki/private/ca.key: ********
 $ docker run -v $OVPN_DATA:/etc/openvpn --rm kylemanna/openvpn:2.4 ovpn_getclient {name} > {name}.ovpn
 ```
 
-* **Leave openvpn server**
+## 2-B. Install and Run Client
 
-```bash
-$ exit
-```
-
-### C-3a. MaxOS X
+### 2-B1. MaxOS X
 
 * **Download OpenVPN client configuation**
 
