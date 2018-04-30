@@ -3,7 +3,7 @@
 ---
 
 # DC/OS Environment
-[[A00 Preflight | wiki/A00-Preflight]] 
+[[A00 Preflight | /wiki/A00-Preflight]] 
 
 [[B00 Common | https://github.com/ghilbut/ansible/wiki/B00-Common]]  
 [[B01 HAProxy | https://github.com/ghilbut/ansible/wiki/B01-HAProxy]]  
