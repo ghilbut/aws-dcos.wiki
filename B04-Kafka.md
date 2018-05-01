@@ -44,7 +44,7 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={zone} install-kafka.yml
 >     * owner: {{ owner }}
 > 6. 보안그룹 구성 (Configure Security Group)
 >     * Select an existing security group
->       * {{ public security group }}
+>       * {{ private security group }}
 > 7. 검토 (Review)
 >     * press **Launch**
 >
