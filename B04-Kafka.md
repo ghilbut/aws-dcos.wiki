@@ -12,7 +12,6 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={zone} install-kafka.yml
 
 # B. Manual
 
-
 ## B-1. AWS EC2 Configurations
 
 > 1. AMI 선택 (Choose AMI)
@@ -53,9 +52,7 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={zone} install-kafka.yml
 >     * {{ key name }}
 >   * press Launch Instance
 
----
-
-# C. Create Topics
+## B-?. Create Topics
 
 ```bash
 # create topic named telefraf-system-v1
