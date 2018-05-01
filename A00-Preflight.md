@@ -25,5 +25,5 @@ secret_key = ********
 EC2에 SSH로 접근하기 위한 키를 설정한다.
 
 ```bash
-$ $ cp ~/Downloads/{role}.pem files/{role}.pem
+$ cp ~/Downloads/{role}.pem inventories/{role}/files/{role}.pem
 ```
