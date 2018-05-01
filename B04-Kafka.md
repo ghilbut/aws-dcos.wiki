@@ -22,10 +22,10 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={zone} install-kafka.yml
 >     * r4.xlarge
 > 3. 인스턴스 구성 (Configure Instance)
 >     * Number of instances: 1
->     * Network: {{ vpc }}
->     * Subnet: {{ private subnet }}
+>     * Network: {vpc}
+>     * Subnet: {private subnet}
 >     * Network interfaces
->       * Primary IP: {{ private ip address }}
+>       * Primary IP: {private ip address}
 >     * EBS-optimized instance: yes
 > 4. 스토리지 추가 (Add Storage)
 >     * Root
@@ -39,12 +39,12 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={zone} install-kafka.yml
 >       * Volume Type: ST1
 >       * Delete on Termination: yes
 > 5. 태그 추가 (Add Tags)
->     * Name: ec2-{{ zone }}-haproxy
->     * organization: {{ organization }}
->     * owner: {{ owner }}
+>     * Name: ec2-{zone}-kafka
+>     * organization: {organization}
+>     * owner: {owner}
 > 6. 보안그룹 구성 (Configure Security Group)
 >     * Select an existing security group
->       * {{ private security group }}
+>       * {private security group}
 > 7. 검토 (Review)
 >     * press **Launch**
 >
