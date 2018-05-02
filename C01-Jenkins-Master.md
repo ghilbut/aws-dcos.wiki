@@ -1,0 +1,6 @@
+# A. Ansible
+
+---
+
+# B. Manual
+
