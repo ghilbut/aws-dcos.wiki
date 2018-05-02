@@ -4,7 +4,7 @@
 # create aws ec2 instances
 $ ansible-playbook -i inventories/{role}/ -e zone={zone} ec2-dcos-jenkins-master.yml
 
-# install marathon-lb grouped external on DC/OS agent
+# install jenkins master
 $ ansible-playbook -i inventories/{role}/ -e zone={zone} install-dcos-jenkins-master.yml
 ```
 
