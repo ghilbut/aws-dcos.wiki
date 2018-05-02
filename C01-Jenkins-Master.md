@@ -35,10 +35,10 @@ $ ansible-playbook -i inventories/{role}/ -e zone={zone} install-dcos-jenkins-ma
 >     * EBS
 >       * Device: /dev/sdb
 >       * Size: 64 (GiB)
->       * Volume Type: ST1
+>       * Volume Type: GP2
 >       * Delete on Termination: yes
 > 5. 태그 추가 (Add Tags)
->     * Name: ec2-{{ zone }}-dcos-jenkins
+>     * Name: ec2-{{ zone }}-dcos-jenkins-master
 >     * organization: {{ organization }}
 >     * owner: {{ owner }}
 > 6. 보안그룹 구성 (Configure Security Group)
@@ -52,4 +52,4 @@ $ ansible-playbook -i inventories/{role}/ -e zone={zone} install-dcos-jenkins-ma
 >     * {{ key name }}
 >   * press Launch Instance
 
-## B-2. Install DC/OS Bootstrap server
+## B-2. Install 
