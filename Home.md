@@ -1,4 +1,4 @@
-# VPC
+# A. VPC
 
 [[A00 Preflight | A00-Preflight]]  
 [[A01 VPC Environment | A01-VPC-Environment]]  
@@ -6,7 +6,7 @@
 
 ---
 
-# DC/OS Environment
+# B. DC/OS Environment
 
 [[B00 Common | B00-Common]]  
 [[B01 HAProxy | B01-HAProxy]]  
@@ -19,9 +19,9 @@
 
 ---
 
-# CI/CD
+# C. CI/CD Pipeline
 
 ---
 
-# Zero-Downtime Deploy
+# Zero-Downtime Deploy Guide
 
