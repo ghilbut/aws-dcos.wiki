@@ -2,10 +2,10 @@
 
 ```bash
 # create aws ec2 instances
-$ ansible-playbook -i inventories/{role}/ -e zone={zone} ec2-jenkins-master.yml
+$ ansible-playbook -i inventories/{role}/ -e zone={zone} ec2-dcos-jenkins-master.yml
 
 # install marathon-lb grouped external on DC/OS agent
-$ ansible-playbook -i inventories/{role}/ -e zone={zone} install-jenkins-master.yml
+$ ansible-playbook -i inventories/{role}/ -e zone={zone} install-dcos-jenkins-master.yml
 ```
 
 ---
