@@ -24,6 +24,10 @@ AWS에서 하나의 Region은 a,b,c로 구분되는 3개의 AZ들을 갖는다. 
 
 ![3 availability zones](https://github.com/ghilbut/aws-dcos/blob/master/wiki/images/3-availability-zones.png)
 
+> 아래 내용을 작성하며 생각하게 된 것인데 위 모델에서 Quorum을 만족하는 두 개의 AZ들이 네트워크에서 서로는 연결된 상태로 다른 네트워크들과 분리된 상태라면, 외부에서 보았을 때 정상인 회선의 클러스터에 문제가 있는 상황이고 장애를 극복한 두 AZ는 실제로 외부에서 접근 불가능하기에 쓸모가 없어질 수 있다. 여러 가지 상황을 고려하면 결국 3개의 AZ들에서도 독립된 구성을 가져가는 것이 맞는 것인지를 생각해보게 된다. 물론, 이와 같은 확률은 무척이나 희박하겠지만...
+
 ## C-2. Double Availability Zones (Seoul / ap-northeast-2)
+
+아래의 구성은 앞서의 구성과 다른 형태를 띄고 있는데, 그 이유는 Seoul Region의 경우 AZ가 2개 밖에 존재하지 않는다. 이러한 상황에서 Master를 두 개의 AZ에 걸쳐 공유하게 구성한다면, 두 AZ 사이에서 네트워크 단절이 일어났을 때, ZooKeeper Ensemble에서 Quorum을 채우지 못한 한쪽 노드가 불능이 된다. 만약 Quorum을 만족시키는 AZ에 장애가 발생한 것이라면 Region 전체가 위험한 상황이다. 따라서, 각 Region이 독립된 DC/OS 클러스터를 구성하도록 했다.
 
 ![2 availability zones](https://github.com/ghilbut/aws-dcos/blob/master/wiki/images/2-availability-zones.png)
