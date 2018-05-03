@@ -4,7 +4,7 @@
 
 > VPC 환경을 자동으로 구성한다.  
 > VPC와 Subnet, Internet Gateway, NAT, Routing Table, Security Group 등이 구성된다.  
-> 결과값(ID 등)들은 **[[A00 Preflight | A00-Preflight]]** 페이지에서 소개한 **aws.ini** 파일에 자동 업데이트 된다.
+> 결과값(ID 등)들은 **[[B00 Preflight | B00-Preflight]]** 페이지에서 소개한 **aws.ini** 파일에 자동 업데이트 된다.
 > **aws.ini**에 업데이트 된 값들은 이후의 모든 작업들에서 참조된다.
 
 ```bash
