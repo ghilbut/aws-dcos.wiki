@@ -16,6 +16,12 @@ AWS는 Region과 Availability Zone(이하 AZ)라는 개념으로 구성되어 �
 
 ## C-1. Triple Availability Zones (Standard)
 
+일반적으로 AWS에서 하나의 Region은 a,b,c로 구분되는 3개의 AZ들을 갖는다. 아래 그림은 DC/OS의 가장 기본적인 구성에 대해 간략하게 생각해 볼 수 있는 형태이다. 각 AZ 사이의 데이터 동기화는 Kafka를 통해 유지된다. 일정 시간 동안 특정 AZ의 네트워크가 분리된다고 해도 각 AZ에 독립적으로 존재하는 Kafka에 의해 네트워크 연결이 회복된 후에는 빠른 시간 안에 각 존의 데이터들은 동기화가 될 것이다.
+
+아래 그림에서 Master 구성에 대해 의아한 부분이 있을 것이다. 앞서 클러스터 구성을 복수의 AZ들에 걸쳐 구성하는 것이 좋지 않다고 말한바 있는데, 아래의 그림에서는 DC/OS Master와 ZooKeeper 클러스터들이 3개의 AZ에 걸쳐 구성되어 있다. 아래의 구성에는 결정에 대한 트레이드오프가 있다. 아래 그림과 다르게 각 AZ에 분리된 DC/OS를 구성한다면 서버와 스토리지 비용이 3배 정도 더 들어가게 되며, 배포에 대한 엔드포인트도 3개로 늘어나게 된다. 반대로 아래의 그림과 같이 구성한다면, Master 구성 비용이 1/3로 줄어들게 되지만 Coordination에 대한 지속적인 트래픽 비용이 발생하게 된다.
+
+그럼에도 불구하고 아래 그림에서 엘라스틱서치의 클러스터는 각 AZ에 독립이면서 DC/OS Master는 복수의 AZ에서 공유하도록 한 이유는 ZooKeeper 자체가 통신량이 적은 저속 시스템인 이유도 있고, DC/OS Master는 Active-Standby 모델을 취하고 있어서 5대를 설치해도 항상 하나만 활성화 되기에 각 AZ에 독립적인 Master 구성은 비용적인 측면에서 낭비가 심한 것이 아닌가 생각됐기 때문이다. 사실 이 부분에 대해서는 직접적인 모니터링을 통해 정책을 결정하는 것이 가장 올바른 방법일 것이다.
+
 ![3 availability zones](https://github.com/ghilbut/aws-dcos/blob/master/wiki/images/3-availability-zones.png)
 
 ## C-2. Double Availability Zones (Seoul / ap-northeast-2)
