@@ -1,6 +1,6 @@
-* [[ 1. Install Docker | B00-Common#1-install-docker]]
-  * [[ 1-A. Ansible | B00-Common#1-a-ansible ]]
-  * [[ 1-B. Manual | B00-Common#1-b-manual ]]
+* [[ 1. Install Docker | #1-install-docker]]
+  * [[ 1-A. Ansible | #1-a-ansible ]]
+  * [[ 1-B. Manual | #1-b-manual ]]
 * [[ 2. INSTALL
 
 ---
