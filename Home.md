@@ -2,7 +2,7 @@
 
 ---
 
-# B. VPC
+# B. VPC Environment
 
 [[B00 Preflight | B00-Preflight]]  
 [[B01 VPC Environment | B01-VPC-Environment]]  
@@ -10,7 +10,7 @@
 
 ---
 
-# C. DC/OS Environment
+# C. DC/OS Installation
 
 [[C00 Common | C00-Common]]  
 [[C01 HAProxy | C01-HAProxy]]  
