@@ -53,7 +53,7 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={{zone}} install-dcos-bootst
 $ scp -i files/platform.pem files/platform.pem centos@10.0.0.249:/tmp/platform.pem
 ```
 
-### [[install docker | B00-Common#1-install-docker]]
+### [[install docker | C00-Common#1-install-docker]]
 
 ### install telegraf
 
