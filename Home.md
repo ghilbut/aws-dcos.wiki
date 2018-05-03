@@ -1,6 +1,7 @@
 # A. Overview
 
 [[A00 Overview | A00-Overview]]  
+[[A01 Datacenter Design Strategy on AWS | A01-Datacenter-Design-Strategy-on-AWS]]  
 
 ---
 
