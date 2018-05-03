@@ -7,7 +7,7 @@
 # B. VPC Environment
 
 [[B00 Preflight | B00-Preflight]]  
-[[B01 VPC Environment | B01-VPC]]  
+[[B01 VPC | B01-VPC]]  
 [[B02 OpenVPN | B02-OpenVPN]]  
 
 ---
