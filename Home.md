@@ -1,30 +1,34 @@
-# A. VPC
-
-[[A00 Preflight | A00-Preflight]]  
-[[A01 VPC Environment | A01-VPC-Environment]]  
-[[A02 OpenVPN | A02-OpenVPN]]  
+# A.
 
 ---
 
-# B. DC/OS Environment
+# B. VPC
 
-[[B00 Common | B00-Common]]  
-[[B01 HAProxy | B01-HAProxy]]  
-[[B02 Bootstrap | B02-Bootstrap]]  
-[[B03 Master | B03-Master]]  
-[[B04 Kafka | B04-Kafka]]  
-[[B05 Marathon-LB External | B05-Marathon-LB-External]]  
-[[B06 Metric Aggregation | B06-Metric-Aggregation]]  
-[[B07 Log Aggregation | B07-Log-Aggregation]]  
+[[B00 Preflight | B00-Preflight]]  
+[[B01 VPC Environment | B01-VPC-Environment]]  
+[[B02 OpenVPN | B02-OpenVPN]]  
 
 ---
 
-# C. CI/CD Pipeline
+# C. DC/OS Environment
 
-[[C01 Jenkins Master | C01-Jenkins-Master]]  
-[[C02 Jenkins Agent | C02-Jenkins-Agent]]
+[[C00 Common | C00-Common]]  
+[[C01 HAProxy | C01-HAProxy]]  
+[[C02 Bootstrap | C02-Bootstrap]]  
+[[C03 Master | C03-Master]]  
+[[C04 Kafka | C04-Kafka]]  
+[[C05 Marathon-LB External | C05-Marathon-LB-External]]  
+[[C06 Metric Aggregation | C06-Metric-Aggregation]]  
+[[C07 Log Aggregation | C07-Log-Aggregation]]  
 
 ---
 
-# D. Zero-Downtime Deploy Guide
+# D. CI/CD Pipeline
+
+[[D01 Jenkins Master | D01-Jenkins-Master]]  
+[[D02 Jenkins Agent | D02-Jenkins-Agent]]
+
+---
+
+# E. Zero-Downtime Deploy Guide
 
