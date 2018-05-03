@@ -31,3 +31,8 @@ AWS에서 하나의 Region은 a,b,c로 구분되는 3개의 AZ들을 갖는다. 
 아래의 구성은 앞서의 구성과 다른 형태를 띄고 있는데, 그 이유는 Seoul Region의 경우 AZ가 2개 밖에 존재하지 않는다. 이러한 상황에서 Master를 두 개의 AZ에 걸쳐 공유하게 구성한다면, 두 AZ 사이에서 네트워크 단절이 일어났을 때, ZooKeeper Ensemble에서 Quorum을 채우지 못한 한쪽 노드가 불능이 된다. 만약 Quorum을 만족시키는 AZ에 장애가 발생한 것이라면 Region 전체가 위험한 상황이다. 따라서, 각 Region이 독립된 DC/OS 클러스터를 구성하도록 했다.
 
 ![2 availability zones](https://github.com/ghilbut/aws-dcos/blob/master/wiki/images/2-availability-zones.png)
+
+---
+
+이 Github Repository의 Ansible 구성은 Seoul Region의 구성을 기준으로 작성되었다.
+a존은 모든 클러스터와 구성 요소들이 1대의 서버로만 구성된 미니멀한 형태이며, c존은 HA와 지속적인 Scale-out을 지원할 수 있는 최소한의 조건을 구현하고 있다.
