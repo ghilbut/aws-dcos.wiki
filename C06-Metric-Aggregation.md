@@ -1,13 +1,13 @@
-* [[ 1. InfluxDB | B06-Metric-Aggregation#1-influxdb]]
-  * [[ 1-A. Ansible | B06-Metric-Aggregation#1-a-ansible]]
-  * [[ 1-B. Manual | B06-Metric-Aggregation#1-b-manual]]
-  * [[ 1-C. Create Database and User | B06-Metric-Aggregation#1-c-create-database-and-user]]
-* [[ 2. Grafana | B06-Metric-Aggregation#2-grafana]]
-  * [[ 2-A. Ansible | B06-Metric-Aggregation#2-a-ansible]]
-  * [[ 2-B. Manual | B06-Metric-Aggregation#2-b-manual]]
-* [[ 3. Telegraf Kafka Consumer | B06-Metric-Aggregation#3-telegraf-kafka-consumer]]
-  * [[ 3-A. Ansible | B06-Metric-Aggregation#3-a-ansible]]
-  * [[ 3-B. Manual | B06-Metric-Aggregation#3-b-manual]]
+* [[ 1. InfluxDB | C06-Metric-Aggregation#1-influxdb]]
+  * [[ 1-A. Ansible | C06-Metric-Aggregation#1-a-ansible]]
+  * [[ 1-B. Manual | C06-Metric-Aggregation#1-b-manual]]
+  * [[ 1-C. Create Database and User | C06-Metric-Aggregation#1-c-create-database-and-user]]
+* [[ 2. Grafana | C06-Metric-Aggregation#2-grafana]]
+  * [[ 2-A. Ansible | C06-Metric-Aggregation#2-a-ansible]]
+  * [[ 2-B. Manual | C06-Metric-Aggregation#2-b-manual]]
+* [[ 3. Telegraf Kafka Consumer | C06-Metric-Aggregation#3-telegraf-kafka-consumer]]
+  * [[ 3-A. Ansible | C06-Metric-Aggregation#3-a-ansible]]
+  * [[ 3-B. Manual | C06-Metric-Aggregation#3-b-manual]]
 
 ---
 
