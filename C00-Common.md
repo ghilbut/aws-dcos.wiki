@@ -1,3 +1,9 @@
+아래 내용은 다른 Ansible Playbook들에서 include 하는 공통 task들을 정리한 것이다.  
+아래의 스크립트들은 별도로 실행될 필요는 없으며,  
+다른 Playbook들의 내용을 이해하는데 참고로만 사용하면 된다.
+
+---
+
 * [[ 1. Install Docker | C00-Common#1-install-docker]]
   * [[ 1-A. Ansible | C00-Common#1-a-ansible ]]
   * [[ 1-B. Manual | C00-Common#1-b-manual ]]
