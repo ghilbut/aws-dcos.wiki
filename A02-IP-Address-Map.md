@@ -1,4 +1,4 @@
-아래의 그림은 Seoul Region(ap-northeast-2)을 기준으로 작성한 것이다. Seoul Region은 다른 지역과 달리 a와 c 두 개의 존만이 존재한다. 따라서 두 개의 Active Zone을 구성하는 것으로 상정하여 기본적인 DMZ과 Private, Protected Zone을 배치하고 IGW 및 NAT 구성을 위한 Network Zone, Kafka와 Elasticsearch의 Scale-out 시 IP 주소를 연속적으로 가져가기 용이하게 각각에 대한 별도의 Zone을 배치하였다. 
+아래의 그림은 **Seoul Region(ap-northeast-2)**을 기준으로 작성한 것이다. Seoul Region은 다른 지역과 달리 a와 c 두 개의 존만이 존재한다. 따라서 두 개의 Active Zone을 구성하는 것으로 상정하여 기본적인 DMZ과 Private, Protected Zone을 배치하고 IGW 및 NAT 구성을 위한 Network Zone, Kafka와 Elasticsearch의 Scale-out 시 IP 주소를 연속적으로 가져가기 용이하게 각각에 대한 별도의 Zone을 배치하였다. 
 
 ![ip address map](https://github.com/ghilbut/aws-dcos/blob/master/wiki/images/ip-address-map.png)
 
