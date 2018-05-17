@@ -41,66 +41,10 @@ $ ansible-playbook -i inventories/{{name}}/ -e zone={{zone}} ec2-ci-server.yml
 >     * {{ key name }}
 >   * press Launch Instance
 
-## B-2. Install HAProxy
+## B-2. Install Base Environment
 
 ### [[install docker | C00-Common#1-install-docker]]
 
+### install java
+
 ### install telegraf
-
-### haproxy log aggregation
-
-### set haproxy configuration
-
-### run haproxy
-
-```bash
-$ docker run -d \
-             -v /etc/haproxy:/usr/local/etc/haproxy:ro \
-             -v /dev/log:/dev/log \
-             --name haproxy \
-             --network host \
-             --restart always \
-             haproxy:1.8.8
-```
-
-### set rsyslog and logrotate
-
-```bash
-$ sudo tee /etc/rsyslog.d/haproxy <<-EOF
-local0.=info     /var/log/haproxy/access.log
-local1.notice    /var/log/haproxy/status.log
-EOF
-
-$ sudo tee /etc/logrotate.d/ <<-EOF
-/var/log/haproxy/access.log
-/var/log/haproxy/status.log {
-  daily
-  missingok
-  nocompress
-  notifempty
-  rotate 3
-  sharedscripts
-  postrotate
-    /usr/bin/systemctl restart rsyslog > /dev/null 2>&1 || true
-  endscript
-}
-EOF
-
-$ sudo systemctl restart rsyslog
-```
-
-## B-3. reload haproxy
-
-```bash
-# check validation
-$ docker run -t \                                                                             
-             -v /etc/haproxy:/usr/local/etc/haproxy:ro \                                      
-             -v /dev/log:/dev/log \                                                           
-             --name haproxy-check \                                                           
-             --rm \                                                                           
-             haproxy:1.8.8 \                                                                  
-             haproxy -c -f /usr/local/etc/haproxy/haproxy.cfg
-
-# reload haproxy
-$ docker kill -s HUP haproxy
-```
