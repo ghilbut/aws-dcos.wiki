@@ -28,11 +28,11 @@
 
 ---
 
-# D. Zero-Downtime Deploy Guide
+# D. CI/CD Pipeline
+
+[[D01 Jenkins Master | D01-Jenkins-Master]]  
+[[D02 Jenkins Agent | D02-Jenkins-Agent]]
 
 ---
 
-# E. CI/CD Pipeline
-
-[[E01 Jenkins Master | E01-Jenkins-Master]]  
-[[E02 Jenkins Agent | E02-Jenkins-Agent]]
+# E. Zero-Downtime Deploy Guide
