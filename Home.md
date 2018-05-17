@@ -34,7 +34,6 @@
 [[D01 Docker Registry | D01-Docker-Registry]]  
 [[D02 Jenkins Master | D02-Jenkins-Master]]  
 [[D03 Jenkins Agent | D03-Jenkins-Agent]]  
-[[D04 HAProxy | D04-HAProxy]]  
 
 ---
 
