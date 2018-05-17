@@ -112,7 +112,7 @@ cache 기능을 비활성화 한다면 설정 내용의 변화에 따라 파일�
   "taskKillGracePeriodSeconds": 60,
   "fetch": [
     {
-      "uri":        "http://{{ path/to/config.yml}} ",
+      "uri":        "http://{{ path/to/config.yml }}",
       "executable": false,
       "extract":    false,
       "cache":      false,
