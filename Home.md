@@ -31,8 +31,10 @@
 # D. CI/CD Pipeline
 
 [[D00 Preflight | D00-Preflight]]  
-[[D01 Jenkins Master | D01-Jenkins-Master]]  
-[[D02 Jenkins Agent | D02-Jenkins-Agent]]  
+[[D01 Docker Registry | D01-Docker-Registry]]  
+[[D02 Jenkins Master | D01-Jenkins-Master]]  
+[[D03 Jenkins Agent | D02-Jenkins-Agent]]  
+[[D04 HAProxy | D04-HAProxy]]  
 
 ---
 
