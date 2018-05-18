@@ -111,7 +111,7 @@ config.yml 파일을 작성했으면, 파일을 http로 서빙 받을 수 있는
       "destPath":   "docker-registry/config.yml"
     }
   ],
-  "label": {
+  "labels": {
     "HAPROXY_GROUP":     "external",
     "HAPROXY_0_ENABLED": "true",
     "HAPROXY_0_VHOST":   "{{ domain name }}",
@@ -174,11 +174,14 @@ docker-registry-web은 config.yml을 통해 설정하기도 하지만, 필요한
     "minimumHealthCapacity": 0
   },
   "taskKillGracePeriodSeconds": 30,
-  "label": {
+  "labels": {
     "HAPROXY_GROUP":     "external",
     "HAPROXY_0_ENABLED": "true",
     "HAPROXY_0_VHOST":   "{{ domain name }}"
-  }
+  },
+  "dependencies": [
+    "/docker-registry"
+  ]
 }
 ```
 
