@@ -6,7 +6,7 @@ $ sudo pip install virtualenv
 $ cd /path/to/aws-dcos
 $ virtualenv .venv
 $ source .venv/bin/activate
-$ pip install -r requiremnts.txt
+$ pip install -r requirements.txt
 ```
 
 ```bash
