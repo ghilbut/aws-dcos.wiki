@@ -8,9 +8,16 @@ AWS에 VPC 환경과 EC2 인스턴스들을 만들수 있는 권한이 있는 AM
 비어있는 카테고리들은 이후 작업들을 통해서 자동으로 채워지게 된다.
 
 ```ini
+[common]
+cluster_name = { DC/OS main UI title }
+domain_name  = { root domain of DC/OS environment }
+
 [credential]
 access_key = ********
 secret_key = ********
+
+[s3]
+docker_registry = { bucket name to store private docker images }
 
 [network]
 
