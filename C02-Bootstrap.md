@@ -77,7 +77,7 @@ EOF
 
 # create config.yaml
 $ tee /home/centos/dcos/bootstrap/genconf/config.yaml <<-EOF
-bootstrap_url: http://10.0.0.249
+bootstrap_url: http://10.0.0.249/bootstrap
 cluster_name: {{ DC/OS cluster name }}
 exhibitor_storage_backend: static
 master_discovery: static
@@ -101,13 +101,16 @@ $ cd /home/centos/dcos/bootstrap
 $ curl -OL https://downloads.dcos.io/dcos/stable/1.11.1/dcos_generate_config.sh
 $ sudo bash dcos_generate_config.sh --genconf
 
+# make nginx root document directory and DC/OS fetch directory
+$ mkdir -p /home/centos/dcos/htdocs/fetch
+
 # make file for health check
-$ tee /home/centos/dcos/bootstrap/genconf/serve/health <<-EOF
+$ tee /home/centos/dcos/htdocs/health <<-EOF
 OK
 EOF
 
 # run nginx server
-$ docker run -d -p 80:80 --name dcos.nginx -v /home/centos/dcos/bootstrap/genconf/serve:/usr/share/nginx/html:ro nginx
-$ curl http://bootstrap.dcos.in/health
+$ docker run -d -p 80:80 --name dcos.nginx -v /home/centos/dcos/htdocs:/usr/share/nginx/html -v /home/centos/dcos/bootstrap/genconf/serve:/usr/share/nginx/html/bootstrap:ro nginx
+$ curl http://10.0.0.249/health
 OK
 ```
