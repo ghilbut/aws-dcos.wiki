@@ -88,6 +88,7 @@ $ sudo vi /home/ubuntu/openvpn/openvpn.conf
 ...
 # append below option
 push "route 10.0.0.0 255.255.0.0"
+duplicate-cn
 ```
 
 * **Run openvpn with docker**
