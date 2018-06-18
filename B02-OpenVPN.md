@@ -94,7 +94,7 @@ duplicate-cn
 * **Run openvpn with docker**
 
 ```bash
-$ docker run -v $OVPN_DATA:/etc/openvpn -d -p 1194:1194/udp --cap-add=NET_ADMIN --name openvpn kylemanna/openvpn:2.4
+$ docker run -v $OVPN_DATA:/etc/openvpn -d -p 1194:1194/udp --cap-add=NET_ADMIN --name openvpn --restart unless-stopped kylemanna/openvpn:2.4
 ```
 
 * **Create client setting file**
